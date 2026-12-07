@@ -98,6 +98,19 @@ The purpose of hypothesis testing is to determine whether obesrved differences i
 * Target actions represent Conversion proxies and do not necessarily indicate completed subscriptions.
 * Observed relationships do not necessarily imply causations.
 
+## Requirements
+* Python 3
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Statsmodels
+* IPython
+* Jupyter Notebook
+
+Install the required dependencies:
+**pip install -r requirements.txt**
+
 ## Project Status
 
 Capstone project in Data Analytics.
