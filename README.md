@@ -72,11 +72,17 @@ The exploratory analysis focuses on understanding traffic distribution and user 
 The analysis evaluates three main hypotheses:
 |Hypothesis|Comparison|
 |----------|-----------|
-|Hypothesis 1|`Organic` vs `Paid` traffic Conversion|
-|Hypothesis 2|`Mobile` vs `Desktop` Conversion|
-|Hypothesis 3|`Moscow + Moscow Oblast + Saint Peterburg` vs `Other cities`|
+|Hypothesis 1|`Organic` vs `Paid` traffic Conversion ![Organic vs. Paid](images/org_paid.png)| 
+|Hypothesis 2|`Mobile` vs `Desktop` Conversion![Mobile vs. Desktop](images/mob_des.png)|
+|Hypothesis 3|`Moscow + Moscow Oblast + Saint Peterburg` vs `Other cities` <img width="386" height="150" alt="image" src="https://github.com/user-attachments/assets/97d7e32d-6c01-4389-b65b-037814e7dd1f" />|
 
 The purpose of hypothesis testing is to determine whether obesrved differences in Conversion Rates are statistically significant.
+
+## Traffic Distribution
+![Traffic Distribution](images/traffic.png)
+
+## Efficency Traffic Source 
+![Efficency Traffic Sources](images/efficency.png)
 
 ## Key Findings
 |Reseach question|Result|Statistical significance|
@@ -84,8 +90,14 @@ The purpose of hypothesis testing is to determine whether obesrved differences i
 |Organic vs. Paid|`Organic` = 0.858% `Paid` = 0.778%|*p_value* = 0.054970|
 |Mobile vs. Desktop|`Mobile` = 0.879% `Desktop` = 0.942% |*p_value* = 0.000713|
 |Geographical Perfomance|`Moscow + MO + SPB` = 0.926 `Other` = 0.892|*p_value* = 0.054970|
-|Best traffic sources| Highest Number of sessions - `ZpYIoDJMcFzVoPFsHGJL` (6215) / Highest CR - `iNFgfQPqHPBuvGCYtrQE` (2.43%)| --|
-|Social media effectiveness| Highest CR = **12.3%** ; SMM channel / Traffic volume = **1.86M sessions**|--|
+
+<img width="691" height="153" alt="image" src="https://github.com/user-attachments/assets/97cb01e2-d809-475c-abc2-0e997cc535ad" />
+
+|Research question| Result|
+|----|----|
+|Best traffic sources| Highest Number of sessions - `ZpYIoDJMcFzVoPFsHGJL` (6215) / Highest CR - `iNFgfQPqHPBuvGCYtrQE` (2.43%)|
+|Social media effectiveness| Highest CR = **12.3%** ; SMM channel / Traffic volume = **1.86M sessions**|
+
 ## Business Recommendations
 
 1. Retain major traffic sources that drive the core volume of conversions, and further investigate the campaigns and cities that have already demonstrated high conversion rates.
