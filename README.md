@@ -18,6 +18,12 @@ The analysis focuses on the following business questions:
 * Which car brands and models generate the highest user interest?
 * How effective are social media channels in attracting and converting users?
 
+## Business Recommendations
+
+1. Retain major traffic sources that drive the core volume of conversions, and further investigate the campaigns and cities that have already demonstrated high conversion rates.
+2. Consider both model popularity and the share of sessions with a target action simultaneously. Additionally, investigate the user journey for models with high demand but relatively low conversion rates.
+3. Recommeneded to investigate the `smm` segment and scale this specific direction.
+
 ## Dataset
 The project is based on two Google Analytics datasets:
 |Dataset | Description|
@@ -97,12 +103,6 @@ The purpose of hypothesis testing is to determine whether obesrved differences i
 |----|----|
 |Best traffic sources| Highest Number of sessions - `ZpYIoDJMcFzVoPFsHGJL` (6215) / Highest CR - `iNFgfQPqHPBuvGCYtrQE` (2.43%)|
 |Social media effectiveness| Highest CR = **12.3%** ; SMM channel / Traffic volume = **1.86M sessions**|
-
-## Business Recommendations
-
-1. Retain major traffic sources that drive the core volume of conversions, and further investigate the campaigns and cities that have already demonstrated high conversion rates.
-2. Consider both model popularity and the share of sessions with a target action simultaneously. Additionally, investigate the user journey for models with high demand but relatively low conversion rates.
-3. Recommeneded to investigate the `smm` segment and scale this specific direction.
 
 ## Limitations
 
